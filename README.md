@@ -126,6 +126,6 @@ src/main/resources/cloud/bigfito/elastic/
 
 | Library | Version |
 |---|---|
-| `co.elastic.clients:elasticsearch-java` | 9.3.3 |
+| `co.elastic.clients:elasticsearch-java` | 9.6.0 |
 | `org.elasticsearch.client:elasticsearch-rest-client` | 9.3.3 |
 | `org.slf4j:slf4j-simple` | 1.7.36 |
